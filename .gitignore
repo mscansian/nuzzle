@@ -1,0 +1,18 @@
+# Local planning docs (not part of the repo)
+DESIGN.md
+ENGINEERING.md
+UX.md
+SLICES.md
+
+# Editor / IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
+
+# Claude Code local overrides
+.claude/settings.local.json
+
+# Logs and stray temp files
+*.log
+.DS_Store
